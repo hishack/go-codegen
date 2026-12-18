@@ -135,13 +135,4 @@ UploadItemImage:
     url: string # 访问地址
 ```
 
-## 交付前自检
 
-- [ ] filename / 接口名 / 字段名都是驼峰,接口名与既有接口不重复
-- [ ] path 不带 group 前缀;同层通配符与同目录既有接口同名
-- [ ] 路径参数写了类型标注,且没在 req 里重复声明
-- [ ] 列表统一 `page`/`pageSize`/`total`/`list`
-- [ ] `res` 单字段确认要的是标量;上传接口有标量 `file`
-- [ ] 字段都有行尾注释;跑过生成并看过 service 签名
-
-更完整的样例可对照 `example/cmd/gen/yaml/threshold.yaml`(注释透传)与 `yamlPath/*.yaml`(边界写法)。
